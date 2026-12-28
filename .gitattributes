@@ -1,0 +1,2 @@
+uploads/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+*.sql text eol=lf
