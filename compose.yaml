@@ -1,0 +1,30 @@
+# Local development only. PostgreSQL stays on the Compose network.
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: mupihome
+      POSTGRES_USER: mupi
+      POSTGRES_PASSWORD: ${MUPI_DEV_PASSWORD:-local-demo-only}
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U mupi -d mupihome"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/mupihome
+      DB_USERNAME: mupi
+      DB_PASSWORD: ${MUPI_DEV_PASSWORD:-local-demo-only}
+    ports:
+      - "127.0.0.1:${MUPI_PORT:-8080}:8080"
+    volumes:
+      - ./uploads:/app/uploads:ro
+volumes:
+  pgdata:
