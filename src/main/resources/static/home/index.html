@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MupiHome by NyNa</title>
+<link rel="icon" href="/auth/bear-sleep.png">
+
+<link rel="stylesheet" href="/auth/fonts.css">
+<link rel="stylesheet" href="/auth/tokens.css">
+<link rel="stylesheet" href="/home/home.css?v=23">
+<script type="module" src="/home/page.mjs?v=9"></script>
+<link rel="stylesheet" href="/home/brand.css?v=2">
+</head>
+<body>
+<main id="top">
+<div class="hero">
+<div class="room-scene" aria-hidden="true">
+<picture>
+  <source media="(min-width:1025px) and (min-aspect-ratio:2/1)" srcset="/home/saigon-suite-v2.png" width="1815" height="866">
+  <img id="skyline" src="/home/saigon-room.png" width="1585" height="992" fetchpriority="high" alt="">
+</picture>
+<!-- Follow the frame rather than cutting through the flowers, cup and table. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <clipPath id="glass" clipPathUnits="objectBoundingBox">
+   <path transform="scale(.000630517 .001008065)" d="M566 128 L1096 202 L1483 25 V454 L1473 553 L1430 650 L1300 641 L1096 599 L901 617 L769 598 L566 579 Z"/>
+  </clipPath>
+  <clipPath id="panorama" clipPathUnits="objectBoundingBox">
+   <path transform="scale(.000550964 .001154734)" d="M767 266 H1334 V527 L1301 564 L1182 593 L1060 602 H767 Z"/>
+  </clipPath>
+ </defs>
+</svg>
+<picture class="exterior">
+ <source media="(min-width:1025px) and (min-aspect-ratio:2/1)" srcset="/home/hanoi-suite-v2.png" width="1815" height="866">
+ <img id="lake" src="/home/lake-view.png" width="1586" height="992" decoding="async" alt="">
+</picture>
+ <div class="petal-field"></div>
+</div>
+<header>
+<a class="brand" href="/" aria-label="MupiHome"><div class="wordmark"><svg viewBox="0 0 44 54" aria-hidden="true"><path d="M1 14 22 1 43 14V31L32 38V31L37 28V17L32 14V46L26 50V10L24 9V53L18 49V10L15 12V47L9 43V16L7 17V36L1 32Z"/></svg><span>MUPI</span>HOME</div></a>
+<nav id="links"><a href="#top" aria-current="page" data-en="Home">Trang chủ</a>
+<a href="#locations" data-en="Locations">Cơ sở</a><button data-list="rooms" data-en="Rooms">Phòng</button>
+<button data-list="offers" data-en="Offers">Ưu đãi</button><button data-list="contact" data-en="Contact">Liên hệ</button></nav>
+<div class="tools"><button lang="vi" aria-label="Tiếng Việt"><svg viewBox="0 0 30 20"><path fill="#df0015" d="M0 0h30v20H0z"/><path fill="#ff0" d="M15 3l4 13-11-8h14l-11 8z"/></svg></button><button lang="en" aria-label="English"><svg viewBox="0 0 30 20"><path fill="#142569" d="M0 0h30v20H0z"/><path stroke="white" stroke-width="5" d="M0 0l30 20M0 20L30 0"/><path stroke="#cb1529" stroke-width="2" d="M0 0l30 20M0 20L30 0"/><path stroke="white" stroke-width="7" d="M15 0v20M0 10h30"/><path stroke="#cb1529" stroke-width="4" d="M15 0v20M0 10h30"/></svg></button>
+<a class="login" href="/auth/index.html#login"><span data-en="Sign in">Đăng nhập</span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#15151b" d="M8 9a4 4 0 108 0 4 4 0 10-8 0M5 19a7 6 0 0114 0Z"/></svg></a>
+<button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button></div>
+</header>
+<div class="intro"><span class="welcome" data-en="WELCOME TO">Chào mừng bạn đến</span><h1 class="wordmark"><span>MUPI</span> HOME</h1>
+<svg viewBox="80 381 200 68" aria-label="by NyNa"><image href="/home/details.png" width="1586" height="992"/></svg></div>
+<div class="search-slot"><form id="search"><button id="expand" type="button" aria-expanded="false" aria-controls="filters"><span data-en="Find a room">Tìm phòng</span><span aria-hidden="true">⌄</span></button>
+<div class="rental"><div class="cities">
+<button type="button" data-city="hanoi" aria-label="Hà Nội"><span><img src="/home/hanoi-circle.png" alt=""></span></button>
+<button type="button" data-city="saigon" aria-label="Hồ Chí Minh" aria-pressed="true"><span><svg viewBox="1256 393 268 268"><image href="/home/details.png" width="1586" height="992"/></svg></span></button>
+</div>
+<div class="caption"><div aria-live="polite"><strong id="city">Hồ Chí Minh</strong><div id="line">Rực rỡ giữa lòng thành phố</div></div>
+<div class="controls"><button type="button" data-step="-1" aria-label="Previous">←</button><button type="button" data-step="1" aria-label="Next">→</button></div></div>
+<div class="tabs"><label><input type="radio" name="mode" value="day" checked><span data-en="Daily">Theo ngày</span></label><label><input type="radio" name="mode" value="short"><span data-en="3 hours">3 giờ</span></label></div>
+</div>
+<div class="grid" id="filters">
+<label><svg viewBox="0 0 24 24"><path d="M20 10Q20 14 12 22Q4 14 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-en="Location">Cơ sở</span><select id="place"><option value="" data-en="All locations">Tất cả cơ sở</option></select></label>
+<label><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="17" rx="2"/><path d="M7 2v6m10-6v6M3 11h18M8 15h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></svg><span id="dayLabel" data-en="Check-in">Nhận phòng</span><input type="date" id="arrival" required><small data-en="Select date">Chọn ngày</small></label>
+<label><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="17" rx="2"/><path d="M7 2v6m10-6v6M3 11h18M8 15h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></svg><span id="endLabel" data-en="Check-out">Trả phòng</span><input type="date" id="departure" required><small data-en="Select date">Chọn ngày</small>
+</label>
+<label class="time-slot" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span data-en="Start time">Giờ bắt đầu</span><select id="hour" required disabled><option value="" disabled selected data-en="Select hour">Chọn giờ</option></select></label>
+<label class="time-slot" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span data-en="End time">Giờ kết thúc</span><input type="text" placeholder="—" id="finish" readonly aria-describedby="tomorrow"><output id="tomorrow" for="hour arrival" aria-live="polite"></output></label>
+<label><svg viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M3 21v-3a7 5 0 0114 0v3ZM17 4q6 3 0 7m2 3q4 1 3 7"/></svg><span data-en="Guests">Số khách</span><select id="guests"></select></label>
+<button type="submit"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="8"/><path d="m16 16 6 6"/></svg><span data-en="Search">Tìm phòng</span></button>
+</div>
+</form></div>
+
+</div>
+<section id="locations" aria-labelledby="locations-title">
+<div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-en="Our locations">Hệ thống cơ sở</span></div>
+<h2 id="locations-title"><span data-en="Where would you ">Bạn muốn </span><em data-en="like to stay?">dừng chân ở đâu?</em></h2>
+<div class="ornament"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 12 2l10 9m-18-2v13h6V12h4v10h6V9"/></svg></div>
+<p data-en="Explore MUPI HOME locations across Vietnam">Khám phá các cơ sở của MUPI HOME trên toàn quốc</p>
+<div class="destinations"><article class="destination" data-branch="ha-noi">
+  <img class="scenery" src="/home/hanoi-circle.png" alt="Tháp Rùa, Hồ Gươm" loading="lazy">
+  <div class="quantity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20V6m20 14v-8H2v5h20M5 12V8h6v4m2 0V8h6v4"/></svg><span>…</span></div>
+  <div class="details">
+    <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-en="Ha Noi City">Hà Nội</span></h3>
+    <p data-en="Comfort in the heart of the capital">Không gian tiện nghi, trung tâm thủ đô</p>
+    <button type="button" disabled><span data-en="Explore locations">Khám phá cơ sở</span> →</button>
+  </div>
+</article>
+<article class="destination" data-branch="tp-ho-chi-minh">
+  <img class="scenery" src="/home/saigon-morning.jpg" alt="Sông Sài Gòn" loading="lazy">
+  <div class="quantity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20V6m20 14v-8H2v5h20M5 12V8h6v4m2 0V8h6v4"/></svg><span>…</span></div>
+  <div class="details">
+    <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-en="Ho Chi Minh City">Hồ Chí Minh</span></h3>
+    <p data-en="Modern stays in a lively city">Năng động, hiện đại và đầy cảm hứng</p>
+    <button type="button" disabled><span data-en="Explore locations">Khám phá cơ sở</span> →</button>
+  </div>
+</article>
+</div>
+<small class="photo-credit"><span data-en="Ho Chi Minh City photo">Ảnh Hồ Chí Minh</span> · <a href="https://commons.wikimedia.org/wiki/File:Saigon_Skyline.jpg" target="_blank" rel="noopener">Saigon Skyline — David Stanley</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+</section>
+<dialog aria-labelledby="heading"><button id="close" aria-label="Close">×</button><h2 id="heading"></h2><div id="results" aria-live="polite"></div></dialog>
+</main></body></html>

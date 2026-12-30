@@ -1,3 +1,12 @@
 DB_URL=jdbc:postgresql://localhost:5432/mupihome
 DB_USERNAME=postgres
 DB_PASSWORD=
+
+# Google OAuth 2.0 - Paste values after = without quotes (local file only).
+# Redirect URI: http://localhost:8080/login/oauth2/code/google
+spring.security.oauth2.client.registration.google.client-id=
+spring.security.oauth2.client.registration.google.client-secret=
+spring.security.oauth2.client.registration.google.scope=openid,profile,email
+
+# Gmail App Password for kiennhan.290705@gmail.com (no spaces)
+MAIL_PASSWORD=

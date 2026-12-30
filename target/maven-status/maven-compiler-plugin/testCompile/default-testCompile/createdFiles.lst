@@ -1,0 +1,4 @@
+com\homestay\service\BookingIntegrationTest.class
+com\homestay\repository\RepositoryIntegrationTest.class
+com\homestay\auth\RecoveryTest.class
+com\homestay\service\PricingTest.class

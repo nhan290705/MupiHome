@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="MupiHome Dev" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.homestay.MupiHomeApplication" />
+    <module name="mupihomebynyna" />
+    <option name="PROGRAM_PARAMETERS" value="--spring.profiles.active=dev --server.port=8080 --server.address=127.0.0.1" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>

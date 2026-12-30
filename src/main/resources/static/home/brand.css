@@ -1,0 +1,23 @@
+.wordmark {
+  font-family:var(--mupi-font);
+  font-weight:800;
+  letter-spacing:-.04em;
+  white-space:nowrap;
+  color:var(--mupi-cream);
+}
+.brand .wordmark span,.logo .wordmark span {color:#ed2929;margin-right:.21em}
+.intro .wordmark {color:#fff}
+.brand,.logo {container-type:inline-size}
+.brand .wordmark,.logo .wordmark {
+  display:flex;
+  align-items:center;
+  font-size:13.1cqw;
+  line-height:1;
+}
+.logo .wordmark {color:#401614}
+.wordmark svg {
+  flex:0 0 18%;
+  width:18%;
+  margin-right:5%;
+  fill:#ed2929;
+}

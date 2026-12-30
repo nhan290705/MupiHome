@@ -1,0 +1,25 @@
+:root {
+  --mupi-red: #C62828;
+  --mupi-hover: #A51F1F;
+  --mupi-cream: #FAF5ED;
+  --mupi-paper: #fff;
+  --mupi-ink: #282421;
+  --mupi-muted: #655950;
+  --mupi-line: #E8DFD3;
+  --mupi-control-border: #89786B;
+  --mupi-font: "Be Vietnam Pro", system-ui, sans-serif;
+  --mupi-hero: 800 clamp(2rem, 5vw, 4.5rem)/1.14 var(--mupi-font);
+  --mupi-heading: 700 clamp(1.5rem, 3vw, 2.5rem)/1.25 var(--mupi-font);
+  --mupi-body: 400 1rem/1.55 var(--mupi-font);
+  --mupi-gutter: clamp(1rem, 5vw, 5rem);
+  --mupi-max: 82rem;
+  --mupi-section: clamp(2.5rem, 7vw, 6rem);
+  --mupi-gap: clamp(1rem, 2vw, 2rem);
+  --mupi-control: 3rem;
+  --mupi-radius: .625rem;
+  --mupi-panel: 1.25rem;
+  --mupi-motion: 180ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --mupi-motion: 0ms linear; }
+}
