@@ -1,0 +1,121 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:3vh 4vw;background:var(--mupi-cream)}
+.mupi-auth{background:#fff0e3;width:min(100%,1400px);min-height:clamp(700px,56vw,850px);display:grid;grid-template-columns:56% 44%;color:#fff7ef;box-shadow:0 25px 75px #491b122b}
+.art{position:relative;z-index:0}
+.logo,.sign,.sleep{position:absolute}
+.sleep{width:90%;height:80%;top:10%;left:4%;object-fit:contain}
+.register .sleep{left:6%}
+.curve{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:1;pointer-events:none;transform-origin:0 0}
+.register .curve{transform:translateX(-71%)}
+section{position:relative;z-index:2}
+.art{isolation:auto}
+.logo{width:41%;top:4%;left:6%}
+.sign{width:24%;bottom:4%;left:6%}
+.register{grid-template-columns:44% 56%}
+.register .art{grid-area:1/2}
+.register .logo,.register .sign{left:auto;right:6%}
+section{width:74%;margin:auto;display:flex;flex-direction:column;padding:22px 0;min-width:0}
+nav{display:flex;gap:8px;justify-content:end;margin-bottom:14px}
+.register nav{justify-content:start}
+button,a,input{color:inherit}
+button,a{cursor:pointer;touch-action:manipulation}
+button{border:0;background:none;min-height:44px;min-width:44px;padding:0}
+nav svg{display:block;width:42px;border:1px solid white;border-radius:4px;overflow:hidden}
+nav button[aria-pressed=false]{opacity:.7}
+a:hover,button:hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid #ffd156;outline-offset:3px}
+.mupi-auth h1{margin:0 0 20px;color:#fff1df;letter-spacing:-.035em;outline:0}
+.paw{width:.97em;vertical-align:middle;transform:rotate(16deg);margin-left:12px}
+label{display:block;margin:12px 0 6px}
+.field{border-radius:20px;display:flex;background:#760916;align-items:center;padding:0 9px 0 18px;gap:12px;min-height:50px}
+.field svg{width:21px;flex:none}
+.field:focus-within{box-shadow:0 0 0 2px #ffdbab}
+input{background:none;border:0;width:100%;min-width:0;outline:0!important;padding:12px 0}
+input::placeholder{color:#f3c0b8}
+.field button{display:grid;place-items:center}
+a{font-weight:700;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+.forgot{display:flex;justify-content:end;font-size:14px}
+[type=submit],.google{width:100%;display:flex;align-items:center;justify-content:center;border-radius:100px;text-decoration:none;gap:12px;min-height:50px;margin:12px 0}
+.mupi-auth [type=submit]{min-height:54px;color:#b00b1c}
+.google{border:1px solid #ffe4d499;font-weight:600}
+.google svg{width:22px}
+#panel{text-wrap:pretty}
+.home,.swap{text-align:center;margin:7px 0 0}
+.home a{font-weight:400;text-decoration:none}
+[role=alert]:not(:empty){padding:10px 0;font-weight:600;color:#fff1bd}
+button:disabled{opacity:.65;cursor:wait}
+p{overflow-wrap:anywhere}
+@media(min-width:768px) and (max-width:1050px){
+.mupi-auth{grid-template-columns:52% 48%}.register{grid-template-columns:48% 52%}
+section{width:80%}.register section{margin-left:8%}.mupi-auth:not(.register) section{margin-right:8%}
+.art .logo{width:58%}.art .sign{width:36%}}
+@media(max-width:767px){.sign{display:none}.art .sleep{left:auto;right:1%;width:49%;height:100%;top:0}.curve,.register .curve{display:none}.mupi-auth,.mupi-auth.register{background:#b31421}}
+@media(max-width:767px){
+body{padding:12px;align-items:start}
+.mupi-auth,.mupi-auth.register{display:block;min-height:0;width:min(100%,500px)}
+.art{height:132px;background:#fff0e3;overflow:hidden;border-radius:0 0 50% 15% / 0 0 16% 10%}
+.art .logo,.register .logo{width:43%;left:5%;top:32%}
+section{width:88%;padding:8px 0 14px}
+nav,.register nav{margin:0;justify-content:end}
+nav svg{width:34px;margin:auto}
+.mupi-auth h1{font-size:clamp(26px,7.1vw,32px);margin:-42px 0 20px;max-width:calc(100% - 100px);min-height:40px;display:flex;align-items:center}
+.paw{display:none}
+label{margin:8px 0 4px}.field{min-height:46px}.swap{font-size:14px}
+}
+@media(max-width:374px){.mupi-auth h1{font-size:22px}.art{height:100px}section{width:90%}}
+@media(min-width:768px){
+.mupi-auth{min-height:clamp(742px,56vw,850px)}
+}
+@media(min-width:768px) and (max-width:1050px){
+.art .sleep{width:90%;left:2%}
+.register .sleep{left:8%}
+.curve{transform:scaleX(.9)}
+.register .curve{transform:translateX(-54.1%) scaleX(.9)}
+section{width:78%}
+}
+@media(max-width:767px){
+body{display:flex;justify-content:center}
+section{min-height:580px}
+}
+
+@media(max-width:374px){.curve,.register .curve{top:100px;height:calc(100% - 100px)}}
+
+
+
+/* Keep the two states in one frame and fit shorter desktop viewports. */
+@media (min-width:768px){
+  .mupi-auth{width:min(100%,clamp(945px,70vw,1280px));min-height:clamp(680px,70svh,840px)}
+  section{padding:10px 0}
+  nav,.register nav{margin-bottom:4px}
+  .mupi-auth h1{font-size:clamp(32px,2.75vw,46px);margin-bottom:12px}
+  label{margin:7px 0 3px}
+  input{padding:9px 0}
+  .field{min-height:46px}
+  .home,.swap{margin:0}
+  .mupi-auth [type=submit],.google{min-height:46px;margin:9px 0}
+  .register .sleep{left:6%}
+}
+@media (min-width:768px) and (max-height:730px){
+  .mupi-auth{zoom:.88;width:min(100%,clamp(930px,79.55vw,1150px))}
+}
+@media (min-width:768px) and (max-height:640px){
+  .mupi-auth{zoom:.76;width:min(100%,clamp(930px,92vw,1100px))}
+}
+@media (max-width:767px){
+  body{padding:8px}
+  .art{height:clamp(82px,14svh,120px)}
+  section{padding:6px 0;min-height:580px}
+  label{margin:5px 0 3px}
+  input{padding:9px 0}
+  .mupi-auth h1{margin-bottom:10px}
+  .mupi-auth [type=submit],.google{min-height:46px;margin:8px 0}
+  .home,.swap{margin:0}
+}
+ 
+@media (max-width:767px) and (max-height:710px){
+  .art{height:68px}
+  section{padding:2px 0;min-height:550px}
+  label{margin:3px 0 1px}
+  .mupi-auth h1{margin-bottom:4px}
+  .mupi-auth [type=submit],.google{margin:5px 0}
+}

@@ -1,0 +1,12 @@
+.mupi-auth {
+  position:relative; isolation:isolate; overflow:hidden;
+  border-radius:clamp(1rem,3vw,3rem);
+  background:var(--mupi-cream); font:var(--mupi-body);
+}
+.mupi-auth :is(button,input,select,label) {font:inherit}
+.mupi-auth h1 {font:800 clamp(2rem,3.6vw,3.25rem)/1.18 var(--mupi-font)}
+.mupi-auth label {font-weight:600}
+.mupi-auth [type=submit] {
+  font-size:1.0625rem; font-weight:700; min-height:48px;
+  color:var(--mupi-red); background:var(--mupi-cream);
+}

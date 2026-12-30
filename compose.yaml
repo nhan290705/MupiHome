@@ -19,6 +19,7 @@ services:
       db:
         condition: service_healthy
     environment:
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-dev}
       DB_URL: jdbc:postgresql://db:5432/mupihome
       DB_USERNAME: mupi
       DB_PASSWORD: ${MUPI_DEV_PASSWORD:-local-demo-only}
@@ -26,5 +27,7 @@ services:
       - "127.0.0.1:${MUPI_PORT:-8080}:8080"
     volumes:
       - ./uploads:/app/uploads:ro
+      - ./uploads/media:/app/uploads/media
 volumes:
   pgdata:
+
